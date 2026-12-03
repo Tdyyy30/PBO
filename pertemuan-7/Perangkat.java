@@ -1,4 +1,12 @@
-// Pertemuan 6: Implementation Encapsulation in Case Study
+/*
+ * ============================================================
+ *  PERTEMUAN 7 | Memory Management
+ *  File   : Perangkat.java
+ *  Fokus  : Tidak berubah dari pertemuan 6
+ *  Tanda  : bagian yang diberi komentar [P7] = materi baru
+ *           di pertemuan ini
+ * ============================================================
+ */
 public class Perangkat {
     private String nama, jenis, merek, kerusakan, status;
     private double biaya;

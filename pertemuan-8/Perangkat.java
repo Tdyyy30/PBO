@@ -1,6 +1,15 @@
-// Pertemuan 8: Inheritance Basic - ini class induk (superclass)
+/*
+ * ============================================================
+ *  PERTEMUAN 8 | Inheritance Basic
+ *  File   : Perangkat.java
+ *  Fokus  : Class induk (superclass); attribute jadi protected
+ *  Tanda  : bagian yang diberi komentar [P8] = materi baru
+ *           di pertemuan ini
+ * ============================================================
+ */
 // Perubahan: private -> protected supaya bisa diakses subclass
 public class Perangkat {
+    // [P8] protected: bisa diakses subclass (Komputer)
     protected String nama, jenis, merek, kerusakan, status;
     protected double biaya;
 

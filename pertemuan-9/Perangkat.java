@@ -1,3 +1,12 @@
+/*
+ * ============================================================
+ *  PERTEMUAN 9 | Inheritance Details (Case Study)
+ *  File   : Perangkat.java
+ *  Fokus  : Level 1: class induk
+ *  Tanda  : bagian yang diberi komentar [P9] = materi baru
+ *           di pertemuan ini
+ * ============================================================
+ */
 // ===== LEVEL 1: CLASS INDUK =====
 public class Perangkat {
     protected String nama, jenis, merek, kerusakan, status;

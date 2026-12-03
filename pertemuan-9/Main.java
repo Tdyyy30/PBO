@@ -1,3 +1,12 @@
+/*
+ * ============================================================
+ *  PERTEMUAN 9 | Inheritance Details (Case Study)
+ *  File   : Main.java
+ *  Fokus  : Program utama memakai ServisKomputer (3 level)
+ *  Tanda  : bagian yang diberi komentar [P9] = materi baru
+ *           di pertemuan ini
+ * ============================================================
+ */
 import java.util.ArrayList;
 import java.util.Scanner;
 
@@ -87,14 +96,17 @@ public class Main {
         // Input dari user (kosongkan jika tidak ada)
         String catatan = ambilTeks("Catatan (kosongkan jika tidak ada): ");
         String upgrade = ambilTeks("Rencana upgrade (kosongkan jika tidak ada): ");
+        // [P9] Input tambahan: info garansi
         String garansi = ambilTeks("Info garansi (kosongkan jika tidak ada): ");
 
         String jenisFix = isLaptop ? "Laptop" : "PC";
 
+        // [P9] Object dari subclass level 3
         ServisKomputer s = new ServisKomputer(nama, jenisFix, merek, rusak);
         s.setBiaya(biaya);
         s.setCatatan(catatan);
         s.setUpgradeInfo(upgrade);
+        // [P9] Method milik ServisKomputer
         s.setGaransiInfo(garansi);
         daftar.add(s);
 

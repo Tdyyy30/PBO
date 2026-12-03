@@ -1,7 +1,15 @@
+/*
+ * ============================================================
+ *  PERTEMUAN 6 | Implementation Encapsulation in Case Study
+ *  File   : Main.java
+ *  Fokus  : Validasi input dan input merek mengikuti jenis perangkat
+ *  Tanda  : bagian yang diberi komentar [P6] = materi baru
+ *           di pertemuan ini
+ * ============================================================
+ */
 import java.util.ArrayList;
 import java.util.Scanner;
 
-// Pertemuan 6: Studi kasus - input merek mengikuti jenis perangkat
 public class Main {
     static Scanner input = new Scanner(System.in);
     static ArrayList<Perangkat> daftar = new ArrayList<>();
@@ -46,6 +54,7 @@ public class Main {
         System.out.print("Jenis perangkat (PC/Laptop): ");
         String jenis = input.nextLine();
 
+        // [P6] Validasi jenis perangkat
         boolean isLaptop = jenis.equalsIgnoreCase("Laptop");
         boolean isPC = jenis.equalsIgnoreCase("PC");
 
@@ -54,7 +63,7 @@ public class Main {
             return;
         }
 
-        // Laptop -> merek laptop, PC -> merek komponen
+        // [P6] Input merek mengikuti jenis perangkat
         if (isLaptop) {
             System.out.print("Merek laptop: ");
         } else {
@@ -72,6 +81,7 @@ public class Main {
             return;
         }
 
+        // [P6] Menyeragamkan penulisan jenis
         String jenisFix = isLaptop ? "Laptop" : "PC";
 
         Perangkat p = new Perangkat(nama, jenisFix, merek, rusak);

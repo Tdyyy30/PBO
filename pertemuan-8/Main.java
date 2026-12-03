@@ -1,3 +1,12 @@
+/*
+ * ============================================================
+ *  PERTEMUAN 8 | Inheritance Basic
+ *  File   : Main.java
+ *  Fokus  : Program utama memakai object subclass Komputer
+ *  Tanda  : bagian yang diberi komentar [P8] = materi baru
+ *           di pertemuan ini
+ * ============================================================
+ */
 import java.util.ArrayList;
 import java.util.Scanner;
 
@@ -90,8 +99,10 @@ public class Main {
 
         String jenisFix = isLaptop ? "Laptop" : "PC";
 
+        // [P8] Object dari subclass Komputer
         Komputer s = new Komputer(nama, jenisFix, merek, rusak);
         s.setBiaya(biaya);
+        // [P8] Method milik Komputer (subclass)
         s.setCatatan(catatan);
         s.setUpgradeInfo(upgrade);
         daftar.add(s);

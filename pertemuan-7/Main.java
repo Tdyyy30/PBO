@@ -1,7 +1,15 @@
+/*
+ * ============================================================
+ *  PERTEMUAN 7 | Memory Management
+ *  File   : Main.java
+ *  Fokus  : Tidak berubah dari pertemuan 6
+ *  Tanda  : bagian yang diberi komentar [P7] = materi baru
+ *           di pertemuan ini
+ * ============================================================
+ */
 import java.util.ArrayList;
 import java.util.Scanner;
 
-// Pertemuan 7: Main tetap, ditambah MemoryManagement.java sebagai demo
 public class Main {
     static Scanner input = new Scanner(System.in);
     static ArrayList<Perangkat> daftar = new ArrayList<>();

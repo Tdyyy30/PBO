@@ -1,3 +1,12 @@
+/*
+ * ============================================================
+ *  PERTEMUAN 9 | Inheritance Details (Case Study)
+ *  File   : MemoryManagement.java
+ *  Fokus  : Reference variable memakai ServisKomputer
+ *  Tanda  : bagian yang diberi komentar [P9] = materi baru
+ *           di pertemuan ini
+ * ============================================================
+ */
 public class MemoryManagement {
 
     public static void main(String[] args) {
@@ -13,6 +22,7 @@ public class MemoryManagement {
 
         // Reference Variables
         System.out.println("\n-- Reference Variables --");
+        // [P9] Reference variable tipe induk menunjuk object ServisKomputer
         Perangkat p = new ServisKomputer("Tedy", "Laptop", "Asus", "Laptop lambat");
         tampilData(p);
 

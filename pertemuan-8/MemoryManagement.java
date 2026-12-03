@@ -1,3 +1,12 @@
+/*
+ * ============================================================
+ *  PERTEMUAN 8 | Inheritance Basic
+ *  File   : MemoryManagement.java
+ *  Fokus  : Reference variable memakai Komputer
+ *  Tanda  : bagian yang diberi komentar [P8] = materi baru
+ *           di pertemuan ini
+ * ============================================================
+ */
 public class MemoryManagement {
 
     public static void main(String[] args) {
@@ -13,6 +22,7 @@ public class MemoryManagement {
 
         // Reference Variables
         System.out.println("\n-- Reference Variables --");
+        // [P8] Reference variable tipe induk menunjuk object subclass
         Perangkat p = new Komputer("Tedy", "Laptop", "Asus", "Laptop lambat");
         tampilData(p);
 

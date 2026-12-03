@@ -1,7 +1,15 @@
+/*
+ * ============================================================
+ *  PERTEMUAN 4 | Function and Parameter
+ *  File   : Main.java
+ *  Fokus  : Memecah program jadi function dengan parameter dan return value
+ *  Tanda  : bagian yang diberi komentar [P4] = materi baru
+ *           di pertemuan ini
+ * ============================================================
+ */
 import java.util.ArrayList;
 import java.util.Scanner;
 
-// Pertemuan 4: Function and Parameter (menu dipecah jadi function)
 public class Main {
     static Scanner input = new Scanner(System.in);
     static ArrayList<Perangkat> daftar = new ArrayList<>();
@@ -24,6 +32,7 @@ public class Main {
         } while (pilih != 4);
     }
 
+    // [P4] Function tanpa parameter
     static void tampilMenu() {
         System.out.println("\n=== SISTEM SERVIS PC/LAPTOP ===");
         System.out.println("1. Tambah Servis");
@@ -33,16 +42,17 @@ public class Main {
         System.out.print("Pilih menu: ");
     }
 
-    // Function dengan parameter dan return value
+    // [P4] Function dengan parameter + return value
     static boolean jenisValid(String jenis) {
         return jenis.equalsIgnoreCase("PC") || jenis.equalsIgnoreCase("Laptop");
     }
 
-    // Function dengan parameter
+    // [P4] Function dengan parameter
     static void ubahStatusKe(int nomor, String statusBaru) {
         daftar.get(nomor - 1).status = statusBaru;
     }
 
+    // [P4] Function untuk fitur Tambah
     static void tambah() {
         System.out.println("\n=== TAMBAH DATA SERVIS ===");
 
@@ -75,6 +85,7 @@ public class Main {
         System.out.println("Data servis berhasil ditambahkan!");
     }
 
+    // [P4] Function untuk fitur Lihat
     static void tampil() {
         System.out.println("\n=== DATA SERVIS ===");
         if (daftar.isEmpty()) {
@@ -87,6 +98,7 @@ public class Main {
         }
     }
 
+    // [P4] Function untuk fitur Ubah Status
     static void ubahStatus() {
         tampil();
         if (daftar.isEmpty()) {

@@ -1,3 +1,12 @@
+/*
+ * ============================================================
+ *  PERTEMUAN 9 | Inheritance Details (Case Study)
+ *  File   : DemoInheritance.java
+ *  Fokus  : Bukti multilevel inheritance lewat getSuperclass()
+ *  Tanda  : bagian yang diberi komentar [P9] = materi baru
+ *           di pertemuan ini
+ * ============================================================
+ */
 public class DemoInheritance {
 
     public static void main(String[] args) {
@@ -6,6 +15,7 @@ public class DemoInheritance {
         System.out.println("\nRantai pewarisan:");
         System.out.println("Perangkat -> Komputer -> ServisKomputer");
 
+        // [P9] Object subclass level 3
         ServisKomputer s = new ServisKomputer("Tedy", "Laptop", "Lenovo", "Overheat");
         s.setBiaya(150000);
         s.setCatatan("Cek baterai dan charger");

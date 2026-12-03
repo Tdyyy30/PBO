@@ -1,14 +1,23 @@
+/*
+ * ============================================================
+ *  PERTEMUAN 2 | Data Type, Variable, Method and Expression
+ *  File   : Main.java
+ *  Fokus  : Variable, data type (int, double, boolean), dan expression
+ *  Tanda  : bagian yang diberi komentar [P2] = materi baru
+ *           di pertemuan ini
+ * ============================================================
+ */
 public class Main {
     public static void main(String[] args) {
         System.out.println("=== SISTEM SERVIS PC/LAPTOP ===");
 
-        // Variable dengan berbagai tipe data
+        // [P2] Variable dengan berbagai data type
         int jumlahPerangkat = 1;
         double biayaServis = 50000;
         double biayaTambahan = 25000;
         boolean garansiAktif = false;
 
-        // Expression
+        // [P2] Expression (aritmatika dan ternary)
         double total = biayaServis + biayaTambahan;
         double diskon = garansiAktif ? total * 0.1 : 0;
         double totalBayar = total - diskon;

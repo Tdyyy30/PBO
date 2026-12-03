@@ -1,13 +1,23 @@
+/*
+ * ============================================================
+ *  PERTEMUAN 3 | Control Statement
+ *  File   : Main.java
+ *  Fokus  : Control statement: do-while, switch, if-else, for
+ *  Tanda  : bagian yang diberi komentar [P3] = materi baru
+ *           di pertemuan ini
+ * ============================================================
+ */
 import java.util.ArrayList;
 import java.util.Scanner;
 
-// Pertemuan 3: Control Statement (do-while, switch, if-else, for)
 public class Main {
     public static void main(String[] args) {
+        // [P3] Scanner untuk input, ArrayList untuk menyimpan data
         Scanner input = new Scanner(System.in);
         ArrayList<Perangkat> daftar = new ArrayList<>();
         int pilih;
 
+        // [P3] Perulangan do-while (menu berulang sampai Keluar)
         do {
             System.out.println("\n=== SISTEM SERVIS PC/LAPTOP ===");
             System.out.println("1. Tambah Servis");
@@ -19,6 +29,7 @@ public class Main {
             pilih = input.nextInt();
             input.nextLine();
 
+            // [P3] Percabangan switch-case
             switch (pilih) {
                 case 1:
                     Perangkat p = new Perangkat();
@@ -27,6 +38,7 @@ public class Main {
                     System.out.print("Jenis perangkat (PC/Laptop): ");
                     p.jenis = input.nextLine();
 
+                    // [P3] Percabangan if (validasi jenis perangkat)
                     if (!p.jenis.equalsIgnoreCase("PC") && !p.jenis.equalsIgnoreCase("Laptop")) {
                         System.out.println("Jenis perangkat tidak valid!");
                         break;
@@ -54,6 +66,7 @@ public class Main {
                     if (daftar.isEmpty()) {
                         System.out.println("Belum ada data servis!");
                     } else {
+                        // [P3] Perulangan for
                         for (int i = 0; i < daftar.size(); i++) {
                             System.out.println("\nData ke-" + (i + 1));
                             daftar.get(i).tampilInfo();
@@ -78,6 +91,7 @@ public class Main {
                         int s = input.nextInt();
                         input.nextLine();
 
+                        // [P3] Percabangan if - else if - else
                         if (s == 1) {
                             daftar.get(n - 1).status = "Menunggu";
                         } else if (s == 2) {

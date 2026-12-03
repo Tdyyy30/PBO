@@ -1,7 +1,15 @@
+/*
+ * ============================================================
+ *  PERTEMUAN 5 | Encapsulation (Concept)
+ *  File   : Main.java
+ *  Fokus  : Mengubah data lewat setter, bukan akses langsung
+ *  Tanda  : bagian yang diberi komentar [P5] = materi baru
+ *           di pertemuan ini
+ * ============================================================
+ */
 import java.util.ArrayList;
 import java.util.Scanner;
 
-// Pertemuan 5: Main menyesuaikan, akses data lewat setter (field sudah private)
 public class Main {
     static Scanner input = new Scanner(System.in);
     static ArrayList<Perangkat> daftar = new ArrayList<>();
@@ -40,6 +48,7 @@ public class Main {
 
     // Function dengan parameter
     static void ubahStatusKe(int nomor, String statusBaru) {
+        // [P5] Ubah data lewat setter
         daftar.get(nomor - 1).setStatus(statusBaru);
     }
 
@@ -70,6 +79,7 @@ public class Main {
         }
 
         Perangkat p = new Perangkat(nama, jenis, merek, rusak);
+        // [P5] Ubah data lewat setter
         p.setBiaya(biaya);
         daftar.add(p);
         System.out.println("Data servis berhasil ditambahkan!");

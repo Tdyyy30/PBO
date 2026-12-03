@@ -1,4 +1,12 @@
-// Pertemuan 6: Implementation Encapsulation in Case Study
+/*
+ * ============================================================
+ *  PERTEMUAN 6 | Implementation Encapsulation in Case Study
+ *  File   : Perangkat.java
+ *  Fokus  : Encapsulation di studi kasus: label merek PC/Laptop
+ *  Tanda  : bagian yang diberi komentar [P6] = materi baru
+ *           di pertemuan ini
+ * ============================================================
+ */
 public class Perangkat {
     private String nama, jenis, merek, kerusakan, status;
     private double biaya;
@@ -28,7 +36,7 @@ public class Perangkat {
     }
 
     public void tampilInfo() {
-        // Label merek menyesuaikan jenis perangkat (studi kasus)
+        // [P6] Label merek menyesuaikan jenis perangkat
         String labelMerek = jenis.equalsIgnoreCase("PC")
                 ? "Merek komponen : "
                 : "Merek laptop   : ";
